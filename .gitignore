@@ -1,0 +1,9 @@
+.cache/
+target/
+dist/
+*.log
+*.exe
+*.zip
+.env
+.env.*
+!.env.example
